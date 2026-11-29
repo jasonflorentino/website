@@ -349,7 +349,7 @@ pub type NotesError {
 
 Comments are a very effective way to make code easier to understand. This is
 especially valuable for projects with more than one programmer, or projects
-that are expected read and edited over longer periods of time.
+that are expected to be read and edited over longer periods of time.
 
 Comments can explain both _what_ the code does as well as _why_ the code does
 what it does. Often the reader could determine _what_ without the aid of the
