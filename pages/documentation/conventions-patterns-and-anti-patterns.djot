@@ -388,7 +388,7 @@ addition.
 ### Make invalid states impossible
 
 Gleam's type system and custom types enable Gleam programmers to precisely
-model their domain in their code. Types definitions that sufficiently encode
+model their domain in their code. Type definitions that sufficiently encode
 the business rules can make it impossible to construct invalid data, removing
 many types of bugs, and turning the type definitions into documentation for the
 business logic.
